@@ -1,5 +1,5 @@
 {
-    "version": "0.1.32",
+    "version": "0.1.33",
     "description": "A calm place to write for your Astro site. 14-day free trial, then a one-time license.",
     "homepage": "https://zeku.dev",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Zeku keeps itself up to date, so 'scoop update zeku' is optional.",
     "architecture": {
         "64bit": {
-            "url": "https://releases.zeku.dev/download/Zeku_0.1.32_x64-setup.exe#/setup.exe",
-            "hash": "aa807110e6f695d035ed61bf9cf84256537d690a01f8cf80925c5ac07845c053"
+            "url": "https://releases.zeku.dev/download/Zeku_0.1.33_x64-setup.exe#/setup.exe",
+            "hash": "d44b90bb5fbc810e9a5a25df35b69ff840cd82b26125128c4d7cded7db2e2ca4"
         }
     },
     "installer": {
